@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import SignInViewPage from '@/features/auth/components/sigin-view';
+import SignInViewPage from '@/features/auth/components/sign-in-view';
 
 export const metadata: Metadata = {
   title: 'Authentication | Sign In',
@@ -13,7 +13,7 @@ export default async function Page() {
     const response = await fetch(
       'https://api.github.com/repos/kiranism/next-shadcn-dashboard-starter',
       {
-        next: { revalidate: 3600 }
+        next: { revalidate: 86400 }
       }
     );
 
